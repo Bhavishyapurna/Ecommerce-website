@@ -1,0 +1,14 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: arial;
+}
+#shop-btn{
+    background-color:#ff8100;
+}
+#card-width {
+    width: 18rem;
+}
+.nav-item .nav-link {
+    font-size: 20px;
+}
